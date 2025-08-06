@@ -1,0 +1,45 @@
+# nowtime
+
+[![English](https://img.shields.io/badge/README-English-blue.svg)](README.md)
+[![中文](https://img.shields.io/badge/README-中文-red.svg)](README.zh_CN.md)
+
+一个简单的时间显示命令行工具。
+
+## 安装
+
+### 从源码构建
+
+```bash
+git clone https://github.com/sepinetam/nowtime_shell.git
+cd nowtime_shell
+cargo build --release
+```
+
+可执行文件将位于 `./target/release/nowtime`。
+
+## 使用方法
+
+直接运行命令：
+
+```bash
+./nowtime
+```
+
+输出示例：
+```
+2025-08-06 14:54
+```
+
+该工具以 `YYYY-MM-DD HH:MM` 格式显示当前本地时间。
+
+## 开发
+
+本项目使用 Rust 构建。开发模式下运行：
+
+```bash
+cargo run
+```
+
+## 许可证
+
+MIT 许可证
