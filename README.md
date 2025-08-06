@@ -7,15 +7,45 @@ A simple command-line tool to display the current time.
 
 ## Installation
 
-### Building from source
+### Quick Install (Recommended)
 
 ```bash
-git clone https://github.com/sepinetam/nowtime_shell.git
-cd nowtime_shell
-cargo build --release
+cargo install --git https://github.com/sepinetam/nowtime_shell.git
 ```
 
-The executable will be located at `./target/release/nowtime`.
+### Manual Download & Build
+
+1. **Download from GitHub**
+   ```bash
+   git clone https://github.com/sepinetam/nowtime_shell.git
+   cd nowtime_shell
+   ```
+
+2. **Compile**
+   ```bash
+   cargo build --release
+   ```
+
+3. **Install to shell**
+   
+   **Option A: Use cargo install (recommended)**
+   ```bash
+   cargo install --path .
+   ```
+   
+   **Option B: Copy binary manually**
+   ```bash
+   # For macOS/Linux
+   sudo cp target/release/nowtime /usr/local/bin/
+   
+   # Or install to user directory
+   mkdir -p ~/bin
+   cp target/release/nowtime ~/bin/
+   echo 'export PATH="$HOME/bin:$PATH"' >> ~/.zshrc
+   source ~/.zshrc
+   ```
+
+The executable will be available as `nowtime` command globally.
 
 ## Usage
 

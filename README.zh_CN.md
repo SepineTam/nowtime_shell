@@ -7,15 +7,45 @@
 
 ## 安装
 
-### 从源码构建
+### 快速安装（推荐）
 
 ```bash
-git clone https://github.com/sepinetam/nowtime_shell.git
-cd nowtime_shell
-cargo build --release
+cargo install --git https://github.com/sepinetam/nowtime_shell.git
 ```
 
-可执行文件将位于 `./target/release/nowtime`。
+### 手动下载和编译
+
+1. **从GitHub下载**
+   ```bash
+   git clone https://github.com/sepinetam/nowtime_shell.git
+   cd nowtime_shell
+   ```
+
+2. **编译**
+   ```bash
+   cargo build --release
+   ```
+
+3. **安装到shell**
+   
+   **方式A：使用cargo install（推荐）**
+   ```bash
+   cargo install --path .
+   ```
+   
+   **方式B：手动复制二进制文件**
+   ```bash
+   # macOS/Linux
+   sudo cp target/release/nowtime /usr/local/bin/
+   
+   # 或安装到用户目录
+   mkdir -p ~/bin
+   cp target/release/nowtime ~/bin/
+   echo 'export PATH="$HOME/bin:$PATH"' >> ~/.zshrc
+   source ~/.zshrc
+   ```
+
+执行文件将作为全局 `nowtime` 命令可用。
 
 ## 使用方法
 
